@@ -1,12 +1,13 @@
 # Lichuan (Leo / Homer) Hong 洪礼传 — Public Record
 
-**Version:** v2.2 · 2026-11-20 · LinkedIn name-collision check
+**Version:** v2.3 · 2026-12-01 · auto-update
 Website: [leohong.ca](https://leohong.ca/) · GitHub: [@homerlhong](https://github.com/homerlhong)
 
 Each version of this README is one commit; compare any two with `git diff <old> <new> -- README.md`.
 
 | Version | Date | Summary |
 |---|---|---|
+| v2.3 | 2026-12-01 | Auto: OpenAlex new work W1977522459: Li-chuan Hong · 2011 · A fluorescent probe for bo; OpenAlex new work W2393339040: Li-chuan Hong · 2006 · Expandable implants in imm; OpenAlex new work W2954905122: Li-chuan Hong · 2019 · Miridiba (Pledina) Lamella |
 | v2.2 | 2026-11-20 | Correction: LinkedIn shows the searcher's own profile first ("You"), so #1 is not a true ranking. "Leo Hong" has 8+ other LinkedIn profiles in Canada; "Lichuan Hong" is the more distinctive name. |
 | v2.1 | 2026-11-20 | LinkedIn profile located (#1 in LinkedIn's own search for "lichuan hong"); not surfaced by web search. |
 | v2.0 | 2026-11-20 | leohong.ca opened to search engines and AI search (robots.txt, X-Robots-Tag, meta robots fixed; sitemap added). Indexing pending. |
@@ -93,14 +94,24 @@ Plus 2009 PUMC journal paper (as Li-chuan Hong) [V]. The website claims 14; 12 l
 
 <!-- AUTO:START (written by monitor/check.py — do not edit by hand) -->
 ## Auto-monitor (weekly)
-Last checked: **2026-11-24**
+Last checked: **2026-12-01**
 
 | Source | Current |
 |---|---|
 | PubMed (`Hong Lichuan` / `Hong Li-chuan` / `Lichuan H`) | 14 records |
-| OpenAlex works, any field (Lichuan / Li-chuan / Leo / Homer Hong, 洪礼传) | 350 |
+| OpenAlex works, any field (Lichuan / Li-chuan / Leo / Homer Hong, 洪礼传) | 351 |
 | ORCID records named Lichuan Hong | 2 |
-| leohong.ca robots.txt blocks all | False |
-| leohong.ca sitemap URLs | error: ParseError |
+| leohong.ca robots.txt blocks all | error: HTTPError |
+| leohong.ca sitemap URLs | error: HTTPError |
 | GitHub @homerlhong public repos | 12 |
+
+### Changes in v2.3
+- **OpenAlex** new work [W1977522459](https://openalex.org/W1977522459): Li-chuan Hong · 2011 · A fluorescent probe for both pH and Zn2+ based on 2-(1-phenyl-1H-benzo[d]imidazol-2-yl)phenol — *needs review: same person?*
+- **OpenAlex** new work [W2393339040](https://openalex.org/W2393339040): Li-chuan Hong · 2006 · Expandable implants in immediate breast reconstruction — *needs review: same person?*
+- **OpenAlex** new work [W2954905122](https://openalex.org/W2954905122): Li-chuan Hong · 2019 · Miridiba (Pledina) Lamellata Gao and Fang (Coleoptera: Scarabaeidae), a New Species from Guizhou, China, and a — *needs review: same person?*
+- **OpenAlex** new work [W4402986789](https://openalex.org/W4402986789): Leo Hong · 2024 · Patient enrollment to industry- versus NIH-sponsored cancer clinical trials. — *needs review: same person?*
+- **OpenAlex** new work [W7213358498](https://openalex.org/W7213358498): Lichuan Hong · 2026 · CCDC 2518113: Experimental Crystal Structure Determination — *needs review: same person?*
+- **OpenAlex** new work [W7239746852](https://openalex.org/W7239746852): Li-chuan Hong · 2026 · Proteomic Signatures Link Long‑Term Air Pollution Exposure to Schizophrenia Risk: Evidence from the UK Biobank — *needs review: same person?*
+- **OpenAlex** new work [W7240255708](https://openalex.org/W7240255708): Homer Hong · 2026 · Mapping research attention to consumer food waste behavior: a comparative systematic review of Türkiye and New — *needs review: same person?*
+- **leohong.ca** changed: `{"robots_blocks_all": false, "sitemap": "error: ParseError"}` → `{"robots_blocks_all": "error: HTTPError", "sitemap": "error: HTTPError"}`
 <!-- AUTO:END -->
